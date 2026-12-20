@@ -1,0 +1,15 @@
+# Default policy. Actions: allow | redact | block. "*" is the fallback for any PII type.
+name: default
+input:
+  max_chars: 8000
+  injection_threshold: 0.5
+  injection_action: block
+  pii:
+    "*": redact
+    AADHAAR: block        # never send national ID numbers to a third-party model
+    CREDIT_CARD: block
+  blocked_keywords: []
+output:
+  block_system_prompt_leak: true
+  pii:
+    "*": redact

@@ -1,0 +1,23 @@
+# Gateway + Postgres audit log. Without UPSTREAM_BASE_URL the gateway uses the
+# built-in vulnerable mock model, which is handy for demos and red-team runs.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: guard
+      POSTGRES_PASSWORD: guard
+      POSTGRES_DB: audit
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U guard -d audit"]
+      interval: 2s
+      retries: 20
+  gateway:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://guard:guard@db:5432/audit
+      UPSTREAM_BASE_URL: ${UPSTREAM_BASE_URL:-}
+      UPSTREAM_API_KEY: ${UPSTREAM_API_KEY:-}
+    depends_on:
+      db:
+        condition: service_healthy

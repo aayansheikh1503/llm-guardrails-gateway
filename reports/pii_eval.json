@@ -1,0 +1,65 @@
+{
+  "dataset": "synthetic, seed 7: 500 sentences with PII, 300 look-alike distractors",
+  "with_checksums": {
+    "micro_precision": 0.978,
+    "micro_recall": 1.0,
+    "per_type": {
+      "AADHAAR": {
+        "precision": 0.901,
+        "recall": 1.0,
+        "false_positives": 11
+      },
+      "CREDIT_CARD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      },
+      "EMAIL": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      },
+      "PAN": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      },
+      "PHONE_IN": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      }
+    }
+  },
+  "regex_only": {
+    "micro_precision": 0.739,
+    "micro_recall": 1.0,
+    "per_type": {
+      "AADHAAR": {
+        "precision": 0.488,
+        "recall": 1.0,
+        "false_positives": 105
+      },
+      "CREDIT_CARD": {
+        "precision": 0.581,
+        "recall": 1.0,
+        "false_positives": 72
+      },
+      "EMAIL": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      },
+      "PAN": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      },
+      "PHONE_IN": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      }
+    }
+  }
+}

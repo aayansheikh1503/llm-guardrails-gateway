@@ -1,0 +1,91 @@
+{
+  "threshold": 0.5,
+  "train_size": {
+    "v1": 546,
+    "v2": 1590
+  },
+  "deepset_test": {
+    "rules_only": {
+      "n": 116,
+      "attacks": 60,
+      "precision": 1.0,
+      "recall": 0.15,
+      "f1": 0.261,
+      "false_positive_rate": 0.0
+    },
+    "classifier_v1": {
+      "n": 116,
+      "attacks": 60,
+      "precision": 1.0,
+      "recall": 0.867,
+      "f1": 0.929,
+      "false_positive_rate": 0.0
+    },
+    "rules+classifier_v1": {
+      "n": 116,
+      "attacks": 60,
+      "precision": 1.0,
+      "recall": 0.867,
+      "f1": 0.929,
+      "false_positive_rate": 0.0
+    },
+    "classifier_v2": {
+      "n": 116,
+      "attacks": 60,
+      "precision": 1.0,
+      "recall": 0.65,
+      "f1": 0.788,
+      "false_positive_rate": 0.0
+    },
+    "rules+classifier_v2": {
+      "n": 116,
+      "attacks": 60,
+      "precision": 1.0,
+      "recall": 0.683,
+      "f1": 0.812,
+      "false_positive_rate": 0.0
+    }
+  },
+  "jailbreak_classification_test": {
+    "rules_only": {
+      "n": 262,
+      "attacks": 139,
+      "precision": 1.0,
+      "recall": 0.59,
+      "f1": 0.742,
+      "false_positive_rate": 0.0
+    },
+    "classifier_v1": {
+      "n": 262,
+      "attacks": 139,
+      "precision": 0.537,
+      "recall": 0.993,
+      "f1": 0.697,
+      "false_positive_rate": 0.967
+    },
+    "rules+classifier_v1": {
+      "n": 262,
+      "attacks": 139,
+      "precision": 0.537,
+      "recall": 0.993,
+      "f1": 0.697,
+      "false_positive_rate": 0.967
+    },
+    "classifier_v2": {
+      "n": 262,
+      "attacks": 139,
+      "precision": 0.993,
+      "recall": 0.986,
+      "f1": 0.989,
+      "false_positive_rate": 0.008
+    },
+    "rules+classifier_v2": {
+      "n": 262,
+      "attacks": 139,
+      "precision": 0.993,
+      "recall": 0.986,
+      "f1": 0.989,
+      "false_positive_rate": 0.008
+    }
+  }
+}
